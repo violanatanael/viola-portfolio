@@ -1,0 +1,11 @@
+sku,title,price,currency,category,stock
+SKU-001,Wireless Mouse,19.99,USD,Electronics,120
+SKU-002,mechanical keyboard ,49.9,usd,electronics,45
+SKU-001,Wireless Mouse,19.99,USD,Electronics,120
+SKU-003,,9.99,USD,Accessories,200
+SKU-004,USB-C Cable 1m,-4.50,USD,Accessories,300
+SKU-005,Laptop Stand,0,USD,Furniture,15
+SKU-006,Monitor Light Bar,39.00,USD,Electronics,-2
+SKU-007,Desk Mat XL,14.25,USD,,80
+SKU-008,Webcam HD 1080p,abc,USD,Electronics,60
+SKU-009,Headphone Stand,24.99,USD,Accessories,0
